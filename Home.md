@@ -1,1 +1,15 @@
-Welcome to the road-closures-ux wiki!
+# Welcome to the road-closures-ux wiki!
+
+Road Closures project is a UX project exploring the current user experience of Scott Walker, a city employee as he creates the documents and uploads the information to the public concerning road closures with in the Orlando city limits.
+
+Our goal is to create a solution that will have 2 outcomes:
+
+Make Scott's job easier, not harder.
+Output data in an open format to the Data Portal to be used in a map solution available to the public.
+This project will begin as a UX project, mapping Scotts journey as he completes his job to understand his process and pain points. Then we will prototype solutions and work with Scott in a co-creation process to ensure the final product is something that meets Scott's needs.
+
+## Project Lead: Cassie Wilcox @csndra0504
+
+## Stakeholders: Scott Walker, Natalie Bednarz - City of Orlando
+
+
