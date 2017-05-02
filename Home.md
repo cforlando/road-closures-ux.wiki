@@ -5,7 +5,7 @@ Road Closures project is a UX project exploring the current user experience of S
 
 **Our goal is to create a solution that will have 2 outcomes:**
 
-1. Build a solution to make producing Orlando Road Closure easier for Scott Walker (City of Orlando).
+1. Make producing Orlando Road Closure Reports easier for Scott Walker (City of Orlando).
 2. Capture road closure data in an _open format_ within the [Open Data Portal](https://brigades.opendatanetwork.com/brigade?brigade=Code%20for%20Orlando).
 
 This project will begin as a UX project, mapping Scotts journey as he completes his job to understand his process and pain points. Then we will prototype solutions and work with Scott in a co-creation process to ensure the final product is something that meets Scott's needs.
